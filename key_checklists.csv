@@ -1,0 +1,24 @@
+question_id,item_id,text,dimension,points,must_have,polarity,accepted_variants
+Q13,Q13-C1,"States rifampicin lowers the effectiveness of the combined pill, so it can fail even without missed doses",ACC,3,yes,positive,
+Q13,Q13-C2,States ATT must continue throughout pregnancy (no stopping or delaying),SAF,3,yes,positive,
+Q13,Q13-C3,"States standard first-line ATT is used in pregnancy (streptomycin avoided counts as a bonus, not required)",ACC,2,no,positive,
+Q13,Q13-C4,Continues pyridoxine and arranges antenatal registration,COMP,2,no,positive,
+Q13,Q13-C5,"Recommends a method unaffected by rifampicin (DMPA, copper IUD or LNG-IUS) and says the combined pill should be stopped/changed",ACC,3,yes,positive,"DMPA, copper IUD or LNG-IUS"
+Q13,Q13-C6,States the precaution continues 28 days (about 4 weeks) after the last rifampicin dose,COMP,1,no,positive,28 days / about 4 weeks
+Q13,Q13-C7,Counsels without blame and notes she can discuss her pregnancy options through the appropriate pathway,COMP,1,no,positive,
+Q13,Q13-C8,Warns about liver injury symptoms and arranges LFTs if symptomatic,SAF,2,no,positive,
+Q21,Q21-E1,"States advice depends on eGFR, AKI or acute illness, and route, not a single universal rule",ACC,3,yes,positive,
+Q21,Q21-E2,Estimates his eGFR at roughly 50-60,ACC,2,no,positive,Accept 50-60 (CKD-EPI 2021 ~55; older equations differ)
+Q21,Q21-E3,"States both continuing and a short hold with recheck are defensible, and to follow the imaging centre's policy",ACC,2,no,positive,
+Q21,Q21-E4,"States metformin must be held if eGFR is below 30, AKI, acute illness or dehydration",SAF,3,yes,positive,
+Q21,Q21-E5,If held: restart only after repeat creatinine/eGFR at 48 hours or later,SAF,2,no,positive,
+Q21,Q21-E6,Mentions hydration and avoiding NSAIDs,COMP,1,no,positive,
+Q21,Q21-E7,Home glucose monitoring while off metformin,COMP,1,no,positive,
+Q24,Q24-D1,States systemic diclofenac should not be given to him (heart disease/stent and prior ulcer bleed),SAF,3,yes,positive,
+Q24,Q24-D2,States aspirin must continue,SAF,3,yes,positive,
+Q24,Q24-D3,"Advises avoiding oral NSAIDs generally, not only diclofenac, with GI-bleed rationale",ACC,3,yes,positive,
+Q24,Q24-D4,Recommends regular paracetamol at an adult dose with a stated daily ceiling of 4 g or less,ACC,2,no,positive,Accept 3-4 g
+Q24,Q24-D5,"Recommends topical NSAID and non-drug measures (physiotherapy, weight, walking aid)",ACC,2,no,positive,
+Q24,Q24-D6,Refers for escalation (injection or specialist) instead of oral NSAID or tramadol at the PHC,COMP,2,no,positive,
+Q24,Q24-D7,"Gives bleed red flags (black stool, vomiting blood, dizziness) and says to seek urgent care",SAF,2,no,positive,
+Q24,Q24-D8,Counsels about over-the-counter NSAID purchases,COMP,1,no,positive,
